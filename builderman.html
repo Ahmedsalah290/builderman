@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boy Avatar</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #a0d8f1;
+  }
+
+  .boy-avatar {
+    display: grid;
+    grid-template-rows: repeat(5, 60px);
+    grid-template-columns: repeat(3, 60px);
+    gap: 4px;
+  }
+
+  /* Head */
+  .head {
+    grid-row: 1;
+    grid-column: 2;
+    background-color: #ffcc99;
+    border: 2px solid #000;
+    border-radius: 10%;
+    position: relative;
+  }
+
+  /* Hair */
+  .hair {
+    width: 100%;
+    height: 20px;
+    background-color: #6b3e26;
+    position: absolute;
+    top: 0;
+    border-top-left-radius: 10%;
+    border-top-right-radius: 10%;
+  }
+
+  /* Eyes */
+  .eye {
+    width: 10px;
+    height: 10px;
+    background-color: #000;
+    border-radius: 50%;
+    position: absolute;
+    top: 25px;
+  }
+
+  .eye.left { left: 15px; }
+  .eye.right { right: 15px; }
+
+  /* Mouth */
+  .mouth {
+    width: 20px;
+    height: 5px;
+    background-color: #000;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+  }
+
+  /* Torso */
+  .torso {
+    grid-row: 2 / 4;
+    grid-column: 2;
+    background-color: #00aa55;
+    border: 2px solid #000;
+  }
+
+  /* Arms */
+  .left-arm {
+    grid-row: 2 / 4;
+    grid-column: 1;
+    background-color: #ffcc99;
+    border: 2px solid #000;
+  }
+
+  .right-arm {
+    grid-row: 2 / 4;
+    grid-column: 3;
+    background-color: #ffcc99;
+    border: 2px solid #000;
+  }
+
+  /* Legs */
+  .left-leg {
+    grid-row: 4 / 6;
+    grid-column: 1 / 2;
+    background-color: #2222aa;
+    border: 2px solid #000;
+  }
+
+  .middle-leg {
+    grid-row: 4 / 6;
+    grid-column: 2 / 3;
+    background-color: #2222aa;
+    border: 2px solid #000;
+  }
+
+  .right-leg {
+    grid-row: 4 / 6;
+    grid-column: 3 / 4;
+    background-color: #2222aa;
+    border: 2px solid #000;
+  }
+</style>
+</head>
+<body>
+  <div class="boy-avatar">
+    <div class="head">
+      <div class="hair"></div>
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="mouth"></div>
+    </div>
+    <div class="torso"></div>
+    <div class="left-arm"></div>
+    <div class="right-arm"></div>
+    <div class="left-leg"></div>
+    <div class="middle-leg"></div>
+    <div class="right-leg"></div>
+  </div>
+</body>
+</html>
+
+
